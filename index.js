@@ -1,8 +1,16 @@
 // A state on the right of a list item (styled like kirby-explorer's badges in index.css)
 const badge = (text, theme) => ({ text, theme, variant: "filled", size: "xs" });
 
-// Kirby's icon inside a text of a list item (same markup as <k-icon>)
-const icon = (type) => `<svg class="k-icon" data-type="${type}" aria-hidden="true"><use xlink:href="#icon-${type}"></use></svg>`;
+// HTML for the text and info of list items: Kirby 6 only renders HTML marked as trusted (this.$h),
+// plain strings are escaped there – Kirby 5 renders the string as it is. Only for escaped values!
+const trusted = (vm, html) => (html && typeof vm.$h === "function" ? vm.$h(html) : html);
+
+// Kirby's icon inside a text of a list item (same markup as <k-icon>). Kirby 6 no longer puts the icon
+// sprite into the page – then it comes from its URL; Kirby 5 has it in the page (#icon-…)
+const icon = (type) => {
+	const href = (window.panel?.urls?.icons ?? "") + "#icon-" + type;
+	return `<svg class="k-icon" data-type="${type}" aria-hidden="true"><use href="${href}" xlink:href="${href}"></use></svg>`;
+};
 
 // Kirby list items for changed pages and files – in „Changes“ and in the drawer of a past publish. Like the file
 // list of kirby-explorer: the title opens it in the Panel, below it the parent pages as links into the Panel,
@@ -12,8 +20,8 @@ const changeItems = (vm, list) => {
 	const themes = { changed: "notice", new: "positive", deleted: "negative" };
 	return list.map((item, index) => ({
 		id: index,
-		text: escape(item.title),
-		info: item.crumbs.map((crumb) => `<a href="${escape(crumb.panel)}">${escape(crumb.title)}</a>`).join(" › "),
+		text: trusted(vm, escape(item.title)),
+		info: trusted(vm, item.crumbs.map((crumb) => `<a href="${escape(crumb.panel)}">${escape(crumb.title)}</a>`).join(" › ")),
 		link: item.panel ?? false,
 		image: item.image ? { src: item.image, cover: true, back: "pattern" } : { icon: item.type === "file" ? "file" : "page", back: "black" },
 		buttons: [badge(vm.$t("kirbydesk.workflow.status." + item.status), themes[item.status])]
@@ -213,8 +221,8 @@ panel.plugin("kirbydesk/workflow", {
 					return this.history.data.entries.map((entry, index) => ({
 						id: index,
 						// Kirby's clock icon in front of the date and its user icon in front of the name – not as columns of their own
-						text: icon("clock") + this.$helper.string.escapeHTML(entry.date),
-						info: entry.by ? icon("user") + this.$helper.string.escapeHTML(entry.by) : "",
+						text: trusted(this, icon("clock") + this.$helper.string.escapeHTML(entry.date)),
+						info: entry.by ? trusted(this, icon("user") + this.$helper.string.escapeHTML(entry.by)) : "",
 						// With changes: opens what this publish brought live
 						link: entry.commit ? () => this.$panel.drawer.open({
 							component: "k-workflow-commit-drawer",
@@ -367,7 +375,8 @@ panel.plugin("kirbydesk/workflow", {
 					this.$panel.dialog.open("workflow/publish");
 				},
 				row(id, label, info) {
-					return { id, text: this.$helper.string.escapeHTML(label), info, link: false };
+					// info: escaped text or HTML of this plugin (links to GitHub)
+					return { id, text: trusted(this, this.$helper.string.escapeHTML(label)), info: trusted(this, info), link: false };
 				},
 				// A permission: „allowed“ as info, missing as a red badge
 				right(id, label, allowed) {

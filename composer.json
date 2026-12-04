@@ -23,6 +23,7 @@
 		"installer-name": "kirby-workflow"
 	},
 	"require": {
+		"getkirby/cms": "^6.0",
 		"getkirby/composer-installer": "^1.2"
 	}
 }

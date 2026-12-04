@@ -2,7 +2,7 @@
 	"name": "kirbydesk/kirby-workflow",
 	"description": "Publish content from Staging to the live website, right from the Panel – and more editorial workflows.",
 	"type": "kirby-plugin",
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"license": "MIT",
 	"keywords": [
 		"kirby",

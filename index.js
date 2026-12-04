@@ -88,6 +88,10 @@ panel.plugin("kirbydesk/workflow", {
 			created() {
 				this.$panel.events.on("workflow.finished", this.finished);
 			},
+			// Kirby 6 (Vue 3): unmounted – Kirby 5 (Vue 2): destroyed
+			unmounted() {
+				this.$panel.events.off("workflow.finished", this.finished);
+			},
 			destroyed() {
 				this.$panel.events.off("workflow.finished", this.finished);
 			},
@@ -291,13 +295,20 @@ panel.plugin("kirbydesk/workflow", {
 				this.$panel.events.on("workflow.acknowledged", this.load);
 				this.load();
 			},
+			// Kirby 6 (Vue 3): unmounted – Kirby 5 (Vue 2): destroyed
+			unmounted() {
+				this.teardown();
+			},
 			destroyed() {
-				this.$panel.events.off("workflow.started", this.started);
-				this.$panel.events.off("workflow.unwatched", this.unwatched);
-				this.$panel.events.off("workflow.acknowledged", this.load);
-				clearTimeout(this.timer);
+				this.teardown();
 			},
 			methods: {
+				teardown() {
+					this.$panel.events.off("workflow.started", this.started);
+					this.$panel.events.off("workflow.unwatched", this.unwatched);
+					this.$panel.events.off("workflow.acknowledged", this.load);
+					clearTimeout(this.timer);
+				},
 				// All at once in the background – each tab fills as soon as its part arrives. Again after publishing:
 				// the shown tab turns into the spinner until its part is there
 				async load() {

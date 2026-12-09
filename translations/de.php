@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 Änderung',
 	'kirbydesk.workflow.count'           => '{count} Änderungen',
 	'kirbydesk.workflow.history.more'    => 'Vollständigen Verlauf auf GitHub ansehen',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Sichern',
+	'kirbydesk.workflow.backup.publish.content'  => 'Inhalte sichern',
+	'kirbydesk.workflow.backup.running'          => 'Inhalte werden gesichert …',
+	'kirbydesk.workflow.backup.confirm'          => 'Inhalte sichern',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Alle gespeicherten Inhalte werden gesichert. Die Website ist noch nicht live.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Ungespeicherte Änderungen werden nicht gesichert.',
+	'kirbydesk.workflow.backup.running.text'     => 'Die Inhalte werden gesichert. Das kann einen Moment dauern.',
+	'kirbydesk.workflow.backup.done'             => 'Inhalte gesichert',
+	'kirbydesk.workflow.backup.done.text'        => 'Live gehen sie, sobald die Website live ist.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Sichern fehlgeschlagen',
+	'kirbydesk.workflow.backup.error'            => 'Sichern fehlgeschlagen: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Sichern fehlgeschlagen.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Keine Änderungen seit dem letzten Sichern.',
 ];

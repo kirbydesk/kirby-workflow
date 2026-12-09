@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 változás',
 	'kirbydesk.workflow.count'           => '{count} változás',
 	'kirbydesk.workflow.history.more'    => 'Teljes előzmények megtekintése a GitHubon',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Biztonsági mentés',
+	'kirbydesk.workflow.backup.publish.content'  => 'Tartalom biztonsági mentése',
+	'kirbydesk.workflow.backup.running'          => 'Tartalom biztonsági mentése…',
+	'kirbydesk.workflow.backup.confirm'          => 'Tartalom biztonsági mentése',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Az összes mentett tartalomról biztonsági mentés készül. A weboldal még nem nyilvános.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'A nem mentett módosítások nem kerülnek bele.',
+	'kirbydesk.workflow.backup.running.text'     => 'A tartalomról biztonsági mentés készül. Ez eltarthat egy pillanatig.',
+	'kirbydesk.workflow.backup.done'             => 'Biztonsági mentés elkészült',
+	'kirbydesk.workflow.backup.done.text'        => 'Akkor kerül publikálásra, amikor a weboldal elindul.',
+	'kirbydesk.workflow.backup.error.headline'   => 'A biztonsági mentés sikertelen',
+	'kirbydesk.workflow.backup.error'            => 'A biztonsági mentés sikertelen: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'A biztonsági mentés sikertelen.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Nincs változás a legutóbbi biztonsági mentés óta.',
 ];

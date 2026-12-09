@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 alteração',
 	'kirbydesk.workflow.count'           => '{count} alterações',
 	'kirbydesk.workflow.history.more'    => 'Ver histórico completo no GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Fazer backup',
+	'kirbydesk.workflow.backup.publish.content'  => 'Fazer backup do conteúdo',
+	'kirbydesk.workflow.backup.running'          => 'Fazendo backup do conteúdo…',
+	'kirbydesk.workflow.backup.confirm'          => 'Fazer backup do conteúdo',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Será feito backup de todo o conteúdo salvo. O site ainda não está publicado.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Alterações não salvas não serão incluídas no backup.',
+	'kirbydesk.workflow.backup.running.text'     => 'O backup do conteúdo está sendo feito. Isso pode levar um momento.',
+	'kirbydesk.workflow.backup.done'             => 'Backup do conteúdo concluído',
+	'kirbydesk.workflow.backup.done.text'        => 'Ele será publicado assim que o site estiver no ar.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Falha no backup',
+	'kirbydesk.workflow.backup.error'            => 'Falha no backup: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Falha no backup.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Nenhuma alteração desde o último backup.',
 ];

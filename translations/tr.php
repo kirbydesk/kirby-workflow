@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 değişiklik',
 	'kirbydesk.workflow.count'           => '{count} değişiklik',
 	'kirbydesk.workflow.history.more'    => 'Tüm geçmişi GitHub\'da görüntüle',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Yedekle',
+	'kirbydesk.workflow.backup.publish.content'  => 'İçeriği yedekle',
+	'kirbydesk.workflow.backup.running'          => 'İçerik yedekleniyor…',
+	'kirbydesk.workflow.backup.confirm'          => 'İçeriği yedekle',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Kaydedilen tüm içerik yedeklenecek. Web sitesi henüz yayında değil.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Kaydedilmemiş değişiklikler yedeklenmeyecek.',
+	'kirbydesk.workflow.backup.running.text'     => 'İçerik yedekleniyor. Bu biraz zaman alabilir.',
+	'kirbydesk.workflow.backup.done'             => 'İçerik yedeklendi',
+	'kirbydesk.workflow.backup.done.text'        => 'Web sitesi yayına girer girmez yayınlanacak.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Yedekleme başarısız oldu',
+	'kirbydesk.workflow.backup.error'            => 'Yedekleme başarısız oldu: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Yedekleme başarısız oldu.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Son yedeklemeden bu yana değişiklik yok.',
 ];

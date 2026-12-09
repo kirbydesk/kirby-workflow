@@ -12,6 +12,12 @@ const icon = (type) => {
 	return `<svg class="k-icon" data-type="${type}" aria-hidden="true"><use href="${href}" xlink:href="${href}"></use></svg>`;
 };
 
+// Without a live website (setting `backupOnly`) the button only backs up the content: these texts have their own
+// version (`kirbydesk.workflow.backup.…`). Set by the view – the dialog only opens from there
+let backup = false;
+const BACKUP_TEXTS = ["publish.content", "running", "running.text", "done", "done.text", "error.headline", "error", "error.unknown", "changes.none"];
+const text = (vm, key, data) => vm.$t("kirbydesk.workflow." + (backup && BACKUP_TEXTS.includes(key) ? "backup." : "") + key, data);
+
 // Kirby list items for changed pages and files – in „Changes“ and in the drawer of a past publish. Like the file
 // list of kirby-explorer: the title opens it in the Panel, below it the parent pages as links into the Panel,
 // on the right the state
@@ -56,9 +62,9 @@ panel.plugin("kirbydesk/workflow", {
 				heading() {
 					return {
 						confirm: this.headline,
-						running: this.$t("kirbydesk.workflow.running"),
-						done: this.$t("kirbydesk.workflow.done"),
-						failed: this.$t("kirbydesk.workflow.error.headline")
+						running: text(this, "running"),
+						done: text(this, "done"),
+						failed: text(this, "error.headline")
 					}[this.state];
 				},
 				// Only while it runs: Kirby's spinner shows that something happens. The result is told by the box
@@ -68,8 +74,8 @@ panel.plugin("kirbydesk/workflow", {
 				box() {
 					return {
 						confirm: { theme: "notice", text: this.text },
-						running: { theme: "info", text: this.$t("kirbydesk.workflow.running.text") },
-						done: { theme: "positive", text: this.$t("kirbydesk.workflow.done.text") },
+						running: { theme: "info", text: text(this, "running.text") },
+						done: { theme: "positive", text: text(this, "done.text") },
 						// GitHub's reason – without one the headline says it all
 						failed: this.reason ? { theme: "negative", text: this.reason } : null
 					}[this.state];
@@ -179,7 +185,9 @@ panel.plugin("kirbydesk/workflow", {
 				// Requested tab (`?tab=`), otherwise the first
 				tab: String,
 				// Is a content repository set up? Then there is a tab „Changes“
-				hasChanges: Boolean
+				hasChanges: Boolean,
+				// No live website yet: the button only backs up the content
+				backup: Boolean
 			},
 			// Everything from GitHub loads after the page shows: `null` = still loading, then { data, error }
 			data() {
@@ -293,6 +301,7 @@ panel.plugin("kirbydesk/workflow", {
 				this.$panel.events.on("workflow.started", this.started);
 				this.$panel.events.on("workflow.unwatched", this.unwatched);
 				this.$panel.events.on("workflow.acknowledged", this.load);
+				backup = this.backup;
 				this.load();
 			},
 			// Kirby 6 (Vue 3): unmounted – Kirby 5 (Vue 2): destroyed
@@ -303,6 +312,10 @@ panel.plugin("kirbydesk/workflow", {
 				this.teardown();
 			},
 			methods: {
+				// For the template – it can't call the module's function itself
+				backupText(key) {
+					return text(this, key);
+				},
 				teardown() {
 					this.$panel.events.off("workflow.started", this.started);
 					this.$panel.events.off("workflow.unwatched", this.unwatched);
@@ -357,10 +370,10 @@ panel.plugin("kirbydesk/workflow", {
 						if (status.failed) {
 							const reason = status.failed.message;
 							this.$panel.notification.error(reason
-								? this.$t("kirbydesk.workflow.error", { reason })
-								: this.$t("kirbydesk.workflow.error.unknown"));
+								? text(this, "error", { reason })
+								: text(this, "error.unknown"));
 						} else {
-							this.$panel.notification.success(this.$t("kirbydesk.workflow.done"));
+							this.$panel.notification.success(text(this, "done"));
 						}
 						this.load();
 					}
@@ -408,7 +421,7 @@ panel.plugin("kirbydesk/workflow", {
 						<template v-if="!connectionError && !exposed && current === tabs[0]?.name && showPublish" #buttons>
 							<k-button
 								:icon="running ? 'loader' : 'cloud-upload'"
-								:text="running ? $t('kirbydesk.workflow.running') : $t('kirbydesk.workflow.publish.content')"
+								:text="running ? backupText('running') : backupText('publish.content')"
 								variant="filled"
 								size="sm"
 								@click="publish"
@@ -435,7 +448,7 @@ panel.plugin("kirbydesk/workflow", {
 					<template v-else-if="current === 'changes'">
 						<template v-if="!changes" />
 						<k-box v-else-if="changes.error" theme="negative" icon="alert" :text="changes.error" />
-						<k-empty v-else-if="changes.data.length === 0" icon="check">{{ $t("kirbydesk.workflow.changes.none") }}</k-empty>
+						<k-empty v-else-if="changes.data.length === 0" icon="check">{{ backupText("changes.none") }}</k-empty>
 						<k-items v-else :items="changeItems" layout="list" class="k-workflow-items k-workflow-two-lines" />
 					</template>
 

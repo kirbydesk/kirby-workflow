@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 zmiana',
 	'kirbydesk.workflow.count'           => 'Zmiany: {count}',
 	'kirbydesk.workflow.history.more'    => 'Zobacz pełną historię na GitHubie',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Utwórz kopię',
+	'kirbydesk.workflow.backup.publish.content'  => 'Kopia zapasowa treści',
+	'kirbydesk.workflow.backup.running'          => 'Tworzenie kopii zapasowej treści…',
+	'kirbydesk.workflow.backup.confirm'          => 'Kopia zapasowa treści',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Zostanie utworzona kopia zapasowa wszystkich zapisanych treści. Strona nie jest jeszcze opublikowana.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Niezapisane zmiany nie zostaną uwzględnione w kopii.',
+	'kirbydesk.workflow.backup.running.text'     => 'Trwa tworzenie kopii zapasowej treści. To może chwilę potrwać.',
+	'kirbydesk.workflow.backup.done'             => 'Kopia zapasowa utworzona',
+	'kirbydesk.workflow.backup.done.text'        => 'Treści zostaną opublikowane, gdy tylko strona zostanie uruchomiona.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Tworzenie kopii zapasowej nie powiodło się',
+	'kirbydesk.workflow.backup.error'            => 'Tworzenie kopii zapasowej nie powiodło się: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Tworzenie kopii zapasowej nie powiodło się.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Brak zmian od ostatniej kopii zapasowej.',
 ];

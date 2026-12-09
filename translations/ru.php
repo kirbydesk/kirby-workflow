@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 изменение',
 	'kirbydesk.workflow.count'           => 'Изменений: {count}',
 	'kirbydesk.workflow.history.more'    => 'Вся история на GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Сохранить копию',
+	'kirbydesk.workflow.backup.publish.content'  => 'Резервная копия контента',
+	'kirbydesk.workflow.backup.running'          => 'Создание резервной копии…',
+	'kirbydesk.workflow.backup.confirm'          => 'Резервная копия контента',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Будет создана резервная копия всего сохранённого контента. Сайт ещё не опубликован.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Несохранённые изменения не попадут в копию.',
+	'kirbydesk.workflow.backup.running.text'     => 'Создаётся резервная копия контента. Это может занять некоторое время.',
+	'kirbydesk.workflow.backup.done'             => 'Резервная копия создана',
+	'kirbydesk.workflow.backup.done.text'        => 'Контент будет опубликован, как только сайт заработает.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Не удалось создать резервную копию',
+	'kirbydesk.workflow.backup.error'            => 'Не удалось создать резервную копию: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Не удалось создать резервную копию.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Нет изменений с момента последней резервной копии.',
 ];

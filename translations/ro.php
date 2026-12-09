@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 schimbare',
 	'kirbydesk.workflow.count'           => 'Schimbări: {count}',
 	'kirbydesk.workflow.history.more'    => 'Vezi istoricul complet pe GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Fă backup',
+	'kirbydesk.workflow.backup.publish.content'  => 'Backup conținut',
+	'kirbydesk.workflow.backup.running'          => 'Se face backup conținutului…',
+	'kirbydesk.workflow.backup.confirm'          => 'Backup conținut',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Se va face backup întregului conținut salvat. Site-ul nu este încă publicat.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Modificările nesalvate nu vor fi incluse în backup.',
+	'kirbydesk.workflow.backup.running.text'     => 'Se face backup conținutului. Poate dura un moment.',
+	'kirbydesk.workflow.backup.done'             => 'Backup realizat',
+	'kirbydesk.workflow.backup.done.text'        => 'Va fi publicat imediat ce site-ul este online.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Backup-ul a eșuat',
+	'kirbydesk.workflow.backup.error'            => 'Backup-ul a eșuat: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Backup-ul a eșuat.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Nicio schimbare de la ultimul backup.',
 ];

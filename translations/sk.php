@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 zmena',
 	'kirbydesk.workflow.count'           => 'Zmeny: {count}',
 	'kirbydesk.workflow.history.more'    => 'Zobraziť celú históriu na GitHube',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Zálohovať',
+	'kirbydesk.workflow.backup.publish.content'  => 'Zálohovať obsah',
+	'kirbydesk.workflow.backup.running'          => 'Zálohuje sa obsah…',
+	'kirbydesk.workflow.backup.confirm'          => 'Zálohovať obsah',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Všetok uložený obsah sa zálohuje. Web ešte nie je zverejnený.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Neuložené zmeny sa nezálohujú.',
+	'kirbydesk.workflow.backup.running.text'     => 'Obsah sa zálohuje. Môže to chvíľu trvať.',
+	'kirbydesk.workflow.backup.done'             => 'Obsah zálohovaný',
+	'kirbydesk.workflow.backup.done.text'        => 'Zverejní sa, keď bude web spustený.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Zálohovanie zlyhalo',
+	'kirbydesk.workflow.backup.error'            => 'Zálohovanie zlyhalo: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Zálohovanie zlyhalo.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Od poslednej zálohy žiadne zmeny.',
 ];

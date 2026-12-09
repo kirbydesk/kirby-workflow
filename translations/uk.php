@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 зміна',
 	'kirbydesk.workflow.count'           => 'Змін: {count}',
 	'kirbydesk.workflow.history.more'    => 'Уся історія на GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Зберегти копію',
+	'kirbydesk.workflow.backup.publish.content'  => 'Резервна копія контенту',
+	'kirbydesk.workflow.backup.running'          => 'Створення резервної копії…',
+	'kirbydesk.workflow.backup.confirm'          => 'Резервна копія контенту',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Буде створено резервну копію всього збереженого контенту. Сайт ще не опубліковано.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Незбережені зміни не потраплять до копії.',
+	'kirbydesk.workflow.backup.running.text'     => 'Створюється резервна копія контенту. Це може зайняти трохи часу.',
+	'kirbydesk.workflow.backup.done'             => 'Резервну копію створено',
+	'kirbydesk.workflow.backup.done.text'        => 'Контент буде опубліковано, щойно сайт запрацює.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Не вдалося створити резервну копію',
+	'kirbydesk.workflow.backup.error'            => 'Не вдалося створити резервну копію: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Не вдалося створити резервну копію.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Немає змін від останньої резервної копії.',
 ];

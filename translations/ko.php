@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '변경 1건',
 	'kirbydesk.workflow.count'           => '변경 {count}건',
 	'kirbydesk.workflow.history.more'    => 'GitHub에서 전체 기록 보기',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => '백업',
+	'kirbydesk.workflow.backup.publish.content'  => '콘텐츠 백업',
+	'kirbydesk.workflow.backup.running'          => '콘텐츠 백업 중…',
+	'kirbydesk.workflow.backup.confirm'          => '콘텐츠 백업',
+	'kirbydesk.workflow.backup.confirm.text'     => '저장된 모든 콘텐츠를 백업합니다. 웹사이트는 아직 공개되지 않았습니다.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => '저장되지 않은 변경 사항은 백업되지 않습니다.',
+	'kirbydesk.workflow.backup.running.text'     => '콘텐츠를 백업하는 중입니다. 잠시 시간이 걸릴 수 있습니다.',
+	'kirbydesk.workflow.backup.done'             => '콘텐츠 백업 완료',
+	'kirbydesk.workflow.backup.done.text'        => '웹사이트가 공개되면 바로 발행됩니다.',
+	'kirbydesk.workflow.backup.error.headline'   => '백업 실패',
+	'kirbydesk.workflow.backup.error'            => '백업 실패: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => '백업하지 못했습니다.',
+	'kirbydesk.workflow.backup.changes.none'     => '마지막 백업 이후 변경 사항이 없습니다.',
 ];

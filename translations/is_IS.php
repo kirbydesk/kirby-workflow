@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 breyting',
 	'kirbydesk.workflow.count'           => '{count} breytingar',
 	'kirbydesk.workflow.history.more'    => 'Sjá alla söguna á GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Taka afrit',
+	'kirbydesk.workflow.backup.publish.content'  => 'Taka afrit af efni',
+	'kirbydesk.workflow.backup.running'          => 'Afrit af efni er tekið…',
+	'kirbydesk.workflow.backup.confirm'          => 'Taka afrit af efni',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Afrit verður tekið af öllu vistuðu efni. Vefurinn er ekki kominn í loftið.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Óvistaðar breytingar fara ekki í afritið.',
+	'kirbydesk.workflow.backup.running.text'     => 'Verið er að taka afrit af efninu. Það getur tekið smástund.',
+	'kirbydesk.workflow.backup.done'             => 'Afrit tekið af efni',
+	'kirbydesk.workflow.backup.done.text'        => 'Það verður birt um leið og vefurinn fer í loftið.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Afritun mistókst',
+	'kirbydesk.workflow.backup.error'            => 'Afritun mistókst: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Afritun mistókst.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Engar breytingar frá síðasta afriti.',
 ];

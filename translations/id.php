@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 perubahan',
 	'kirbydesk.workflow.count'           => '{count} perubahan',
 	'kirbydesk.workflow.history.more'    => 'Lihat riwayat lengkap di GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Cadangkan',
+	'kirbydesk.workflow.backup.publish.content'  => 'Cadangkan konten',
+	'kirbydesk.workflow.backup.running'          => 'Mencadangkan konten…',
+	'kirbydesk.workflow.backup.confirm'          => 'Cadangkan konten',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Semua konten yang tersimpan akan dicadangkan. Situs web belum dipublikasikan.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Perubahan yang belum disimpan tidak akan dicadangkan.',
+	'kirbydesk.workflow.backup.running.text'     => 'Konten sedang dicadangkan. Ini mungkin memerlukan waktu sebentar.',
+	'kirbydesk.workflow.backup.done'             => 'Konten dicadangkan',
+	'kirbydesk.workflow.backup.done.text'        => 'Konten akan dipublikasikan setelah situs web aktif.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Pencadangan gagal',
+	'kirbydesk.workflow.backup.error'            => 'Pencadangan gagal: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Pencadangan gagal.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Tidak ada perubahan sejak pencadangan terakhir.',
 ];

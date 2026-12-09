@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1件の変更',
 	'kirbydesk.workflow.count'           => '{count}件の変更',
 	'kirbydesk.workflow.history.more'    => 'GitHubで全履歴を見る',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'バックアップ',
+	'kirbydesk.workflow.backup.publish.content'  => 'コンテンツをバックアップ',
+	'kirbydesk.workflow.backup.running'          => 'コンテンツをバックアップ中…',
+	'kirbydesk.workflow.backup.confirm'          => 'コンテンツをバックアップ',
+	'kirbydesk.workflow.backup.confirm.text'     => '保存済みのすべてのコンテンツをバックアップします。Webサイトはまだ公開されていません。',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => '保存されていない変更はバックアップされません。',
+	'kirbydesk.workflow.backup.running.text'     => 'コンテンツをバックアップしています。しばらくお待ちください。',
+	'kirbydesk.workflow.backup.done'             => 'コンテンツをバックアップしました',
+	'kirbydesk.workflow.backup.done.text'        => 'Webサイトの公開と同時に公開されます。',
+	'kirbydesk.workflow.backup.error.headline'   => 'バックアップに失敗しました',
+	'kirbydesk.workflow.backup.error'            => 'バックアップに失敗しました：{reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'バックアップに失敗しました。',
+	'kirbydesk.workflow.backup.changes.none'     => '前回のバックアップ以降、変更はありません。',
 ];

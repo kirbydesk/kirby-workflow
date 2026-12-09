@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 промяна',
 	'kirbydesk.workflow.count'           => '{count} промени',
 	'kirbydesk.workflow.history.more'    => 'Вижте цялата история в GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Архивиране',
+	'kirbydesk.workflow.backup.publish.content'  => 'Архивиране на съдържанието',
+	'kirbydesk.workflow.backup.running'          => 'Архивиране на съдържанието…',
+	'kirbydesk.workflow.backup.confirm'          => 'Архивиране на съдържанието',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Цялото запазено съдържание ще бъде архивирано. Сайтът все още не е публикуван.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Незапазените промени няма да бъдат архивирани.',
+	'kirbydesk.workflow.backup.running.text'     => 'Съдържанието се архивира. Това може да отнеме момент.',
+	'kirbydesk.workflow.backup.done'             => 'Съдържанието е архивирано',
+	'kirbydesk.workflow.backup.done.text'        => 'Ще бъде публикувано, щом сайтът стане достъпен.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Архивирането не бе успешно',
+	'kirbydesk.workflow.backup.error'            => 'Архивирането не бе успешно: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Архивирането не бе успешно.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Няма промени от последното архивиране.',
 ];

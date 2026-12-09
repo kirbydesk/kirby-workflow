@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 項變更',
 	'kirbydesk.workflow.count'           => '{count} 項變更',
 	'kirbydesk.workflow.history.more'    => '在 GitHub 上查看完整歷史記錄',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => '備份',
+	'kirbydesk.workflow.backup.publish.content'  => '備份內容',
+	'kirbydesk.workflow.backup.running'          => '正在備份內容…',
+	'kirbydesk.workflow.backup.confirm'          => '備份內容',
+	'kirbydesk.workflow.backup.confirm.text'     => '所有已儲存的內容都將備份。網站尚未上線。',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => '未儲存的變更不會被備份。',
+	'kirbydesk.workflow.backup.running.text'     => '正在備份內容，可能需要一點時間。',
+	'kirbydesk.workflow.backup.done'             => '內容已備份',
+	'kirbydesk.workflow.backup.done.text'        => '網站上線後即會發佈。',
+	'kirbydesk.workflow.backup.error.headline'   => '備份失敗',
+	'kirbydesk.workflow.backup.error'            => '備份失敗：{reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => '備份失敗。',
+	'kirbydesk.workflow.backup.changes.none'     => '自上次備份以來沒有變更。',
 ];

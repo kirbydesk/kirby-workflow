@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 αλλαγή',
 	'kirbydesk.workflow.count'           => '{count} αλλαγές',
 	'kirbydesk.workflow.history.more'    => 'Δείτε το πλήρες ιστορικό στο GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Αντίγραφο ασφαλείας',
+	'kirbydesk.workflow.backup.publish.content'  => 'Αντίγραφο ασφαλείας περιεχομένου',
+	'kirbydesk.workflow.backup.running'          => 'Δημιουργία αντιγράφου ασφαλείας…',
+	'kirbydesk.workflow.backup.confirm'          => 'Αντίγραφο ασφαλείας περιεχομένου',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Θα δημιουργηθεί αντίγραφο ασφαλείας όλου του αποθηκευμένου περιεχομένου. Ο ιστότοπος δεν είναι ακόμη δημοσιευμένος.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Οι μη αποθηκευμένες αλλαγές δεν θα συμπεριληφθούν.',
+	'kirbydesk.workflow.backup.running.text'     => 'Δημιουργείται αντίγραφο ασφαλείας του περιεχομένου. Αυτό μπορεί να διαρκέσει λίγο.',
+	'kirbydesk.workflow.backup.done'             => 'Το αντίγραφο ασφαλείας δημιουργήθηκε',
+	'kirbydesk.workflow.backup.done.text'        => 'Θα δημοσιευτεί μόλις ο ιστότοπος τεθεί σε λειτουργία.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Η δημιουργία αντιγράφου ασφαλείας απέτυχε',
+	'kirbydesk.workflow.backup.error'            => 'Η δημιουργία αντιγράφου ασφαλείας απέτυχε: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Η δημιουργία αντιγράφου ασφαλείας απέτυχε.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Καμία αλλαγή από το τελευταίο αντίγραφο ασφαλείας.',
 ];

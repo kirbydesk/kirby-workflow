@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '۱ تغییر',
 	'kirbydesk.workflow.count'           => '{count} تغییر',
 	'kirbydesk.workflow.history.more'    => 'مشاهده تاریخچه کامل در GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'پشتیبان‌گیری',
+	'kirbydesk.workflow.backup.publish.content'  => 'پشتیبان‌گیری از محتوا',
+	'kirbydesk.workflow.backup.running'          => 'در حال پشتیبان‌گیری از محتوا…',
+	'kirbydesk.workflow.backup.confirm'          => 'پشتیبان‌گیری از محتوا',
+	'kirbydesk.workflow.backup.confirm.text'     => 'از همهٔ محتوای ذخیره‌شده نسخهٔ پشتیبان تهیه می‌شود. وب‌سایت هنوز منتشر نشده است.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'تغییرات ذخیره‌نشده در نسخهٔ پشتیبان قرار نمی‌گیرند.',
+	'kirbydesk.workflow.backup.running.text'     => 'در حال تهیهٔ نسخهٔ پشتیبان از محتوا. این کار ممکن است کمی طول بکشد.',
+	'kirbydesk.workflow.backup.done'             => 'از محتوا پشتیبان گرفته شد',
+	'kirbydesk.workflow.backup.done.text'        => 'به‌محض راه‌اندازی وب‌سایت منتشر می‌شود.',
+	'kirbydesk.workflow.backup.error.headline'   => 'پشتیبان‌گیری ناموفق بود',
+	'kirbydesk.workflow.backup.error'            => 'پشتیبان‌گیری ناموفق بود: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'پشتیبان‌گیری ناموفق بود.',
+	'kirbydesk.workflow.backup.changes.none'     => 'از آخرین پشتیبان‌گیری تاکنون تغییری وجود ندارد.',
 ];

@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 promjena',
 	'kirbydesk.workflow.count'           => 'Promjene: {count}',
 	'kirbydesk.workflow.history.more'    => 'Pogledajte cijelu historiju na GitHubu',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Napravi kopiju',
+	'kirbydesk.workflow.backup.publish.content'  => 'Sigurnosna kopija sadržaja',
+	'kirbydesk.workflow.backup.running'          => 'Pravljenje sigurnosne kopije…',
+	'kirbydesk.workflow.backup.confirm'          => 'Sigurnosna kopija sadržaja',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Za sav sačuvani sadržaj pravi se sigurnosna kopija. Web stranica još nije objavljena.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Nesačuvane promjene neće biti uključene u kopiju.',
+	'kirbydesk.workflow.backup.running.text'     => 'Pravi se sigurnosna kopija sadržaja. To može potrajati trenutak.',
+	'kirbydesk.workflow.backup.done'             => 'Sigurnosna kopija napravljena',
+	'kirbydesk.workflow.backup.done.text'        => 'Sadržaj će biti objavljen čim web stranica bude objavljena.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Sigurnosna kopija nije uspjela',
+	'kirbydesk.workflow.backup.error'            => 'Sigurnosna kopija nije uspjela: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Sigurnosna kopija nije uspjela.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Nema promjena od posljednje sigurnosne kopije.',
 ];

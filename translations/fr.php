@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 modification',
 	'kirbydesk.workflow.count'           => '{count} modifications',
 	'kirbydesk.workflow.history.more'    => 'Voir l’historique complet sur GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Sauvegarder',
+	'kirbydesk.workflow.backup.publish.content'  => 'Sauvegarder le contenu',
+	'kirbydesk.workflow.backup.running'          => 'Sauvegarde du contenu…',
+	'kirbydesk.workflow.backup.confirm'          => 'Sauvegarder le contenu',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Tout le contenu enregistré sera sauvegardé. Le site n’est pas encore en ligne.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Les modifications non enregistrées ne seront pas sauvegardées.',
+	'kirbydesk.workflow.backup.running.text'     => 'Le contenu est en cours de sauvegarde. Cela peut prendre un moment.',
+	'kirbydesk.workflow.backup.done'             => 'Contenu sauvegardé',
+	'kirbydesk.workflow.backup.done.text'        => 'Il sera publié dès que le site sera en ligne.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Échec de la sauvegarde',
+	'kirbydesk.workflow.backup.error'            => 'Échec de la sauvegarde : {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Échec de la sauvegarde.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Aucune modification depuis la dernière sauvegarde.',
 ];

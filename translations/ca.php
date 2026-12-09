@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 canvi',
 	'kirbydesk.workflow.count'           => '{count} canvis',
 	'kirbydesk.workflow.history.more'    => 'Veure l\'historial complet a GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Fes una còpia',
+	'kirbydesk.workflow.backup.publish.content'  => 'Còpia de seguretat del contingut',
+	'kirbydesk.workflow.backup.running'          => 'Fent una còpia de seguretat…',
+	'kirbydesk.workflow.backup.confirm'          => 'Còpia de seguretat del contingut',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Es farà una còpia de seguretat de tot el contingut desat. El lloc web encara no està publicat.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Els canvis no desats no s\'inclouran a la còpia.',
+	'kirbydesk.workflow.backup.running.text'     => 'S\'està fent una còpia de seguretat del contingut. Pot trigar un moment.',
+	'kirbydesk.workflow.backup.done'             => 'Còpia de seguretat feta',
+	'kirbydesk.workflow.backup.done.text'        => 'Es publicarà quan el lloc web estigui en línia.',
+	'kirbydesk.workflow.backup.error.headline'   => 'No s\'ha pogut fer la còpia de seguretat',
+	'kirbydesk.workflow.backup.error'            => 'No s\'ha pogut fer la còpia de seguretat: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'No s\'ha pogut fer la còpia de seguretat.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Cap canvi des de l\'última còpia de seguretat.',
 ];

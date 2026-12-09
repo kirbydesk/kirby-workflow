@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 ændring',
 	'kirbydesk.workflow.count'           => '{count} ændringer',
 	'kirbydesk.workflow.history.more'    => 'Se hele historikken på GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Sikkerhedskopiér',
+	'kirbydesk.workflow.backup.publish.content'  => 'Sikkerhedskopiér indhold',
+	'kirbydesk.workflow.backup.running'          => 'Sikkerhedskopierer indhold…',
+	'kirbydesk.workflow.backup.confirm'          => 'Sikkerhedskopiér indhold',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Alt gemt indhold sikkerhedskopieres. Websitet er endnu ikke offentliggjort.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Ikke-gemte ændringer sikkerhedskopieres ikke.',
+	'kirbydesk.workflow.backup.running.text'     => 'Indholdet sikkerhedskopieres. Det kan tage et øjeblik.',
+	'kirbydesk.workflow.backup.done'             => 'Indhold sikkerhedskopieret',
+	'kirbydesk.workflow.backup.done.text'        => 'Det udgives, så snart websitet er live.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Sikkerhedskopiering mislykkedes',
+	'kirbydesk.workflow.backup.error'            => 'Sikkerhedskopiering mislykkedes: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Sikkerhedskopiering mislykkedes.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Ingen ændringer siden sidste sikkerhedskopi.',
 ];

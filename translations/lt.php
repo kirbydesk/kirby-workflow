@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 pakeitimas',
 	'kirbydesk.workflow.count'           => 'Pakeitimai: {count}',
 	'kirbydesk.workflow.history.more'    => 'Peržiūrėti visą istoriją GitHub’e',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Kurti atsarginę kopiją',
+	'kirbydesk.workflow.backup.publish.content'  => 'Turinio atsarginė kopija',
+	'kirbydesk.workflow.backup.running'          => 'Kuriama turinio atsarginė kopija…',
+	'kirbydesk.workflow.backup.confirm'          => 'Turinio atsarginė kopija',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Bus sukurta viso išsaugoto turinio atsarginė kopija. Svetainė dar nepaskelbta.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Neišsaugoti pakeitimai į kopiją nepateks.',
+	'kirbydesk.workflow.backup.running.text'     => 'Kuriama turinio atsarginė kopija. Tai gali užtrukti akimirką.',
+	'kirbydesk.workflow.backup.done'             => 'Atsarginė kopija sukurta',
+	'kirbydesk.workflow.backup.done.text'        => 'Turinys bus paskelbtas, kai tik svetainė veiks.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Atsarginės kopijos sukurti nepavyko',
+	'kirbydesk.workflow.backup.error'            => 'Atsarginės kopijos sukurti nepavyko: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Atsarginės kopijos sukurti nepavyko.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Nuo paskutinės atsarginės kopijos pakeitimų nėra.',
 ];

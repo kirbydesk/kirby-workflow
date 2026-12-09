@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 alteração',
 	'kirbydesk.workflow.count'           => '{count} alterações',
 	'kirbydesk.workflow.history.more'    => 'Ver histórico completo no GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Fazer cópia',
+	'kirbydesk.workflow.backup.publish.content'  => 'Cópia de segurança do conteúdo',
+	'kirbydesk.workflow.backup.running'          => 'A fazer cópia de segurança…',
+	'kirbydesk.workflow.backup.confirm'          => 'Cópia de segurança do conteúdo',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Será feita uma cópia de segurança de todo o conteúdo guardado. O site ainda não está publicado.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'As alterações não guardadas não serão incluídas na cópia.',
+	'kirbydesk.workflow.backup.running.text'     => 'A fazer cópia de segurança do conteúdo. Isto pode demorar um momento.',
+	'kirbydesk.workflow.backup.done'             => 'Cópia de segurança concluída',
+	'kirbydesk.workflow.backup.done.text'        => 'Será publicado assim que o site estiver online.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Falha na cópia de segurança',
+	'kirbydesk.workflow.backup.error'            => 'Falha na cópia de segurança: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Falha na cópia de segurança.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Nenhuma alteração desde a última cópia de segurança.',
 ];

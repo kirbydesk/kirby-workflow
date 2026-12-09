@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 change',
 	'kirbydesk.workflow.count'           => '{count} changes',
 	'kirbydesk.workflow.history.more'    => 'See complete history on GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Back Up',
+	'kirbydesk.workflow.backup.publish.content'  => 'Back Up Content',
+	'kirbydesk.workflow.backup.running'          => 'Backing up content…',
+	'kirbydesk.workflow.backup.confirm'          => 'Back up content',
+	'kirbydesk.workflow.backup.confirm.text'     => 'All saved content will be backed up. The website isn’t live yet.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Unsaved changes will not be backed up.',
+	'kirbydesk.workflow.backup.running.text'     => 'The content is being backed up. This may take a moment.',
+	'kirbydesk.workflow.backup.done'             => 'Content backed up',
+	'kirbydesk.workflow.backup.done.text'        => 'It goes live as soon as the website is live.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Backup failed',
+	'kirbydesk.workflow.backup.error'            => 'Backup failed: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Backup failed.',
+	'kirbydesk.workflow.backup.changes.none'     => 'No changes since the last backup.',
 ];

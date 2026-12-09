@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 ändring',
 	'kirbydesk.workflow.count'           => '{count} ändringar',
 	'kirbydesk.workflow.history.more'    => 'Visa hela historiken på GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Säkerhetskopiera',
+	'kirbydesk.workflow.backup.publish.content'  => 'Säkerhetskopiera innehåll',
+	'kirbydesk.workflow.backup.running'          => 'Säkerhetskopierar innehåll…',
+	'kirbydesk.workflow.backup.confirm'          => 'Säkerhetskopiera innehåll',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Allt sparat innehåll säkerhetskopieras. Webbplatsen är inte publicerad ännu.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Osparade ändringar säkerhetskopieras inte.',
+	'kirbydesk.workflow.backup.running.text'     => 'Innehållet säkerhetskopieras. Det kan ta en stund.',
+	'kirbydesk.workflow.backup.done'             => 'Innehåll säkerhetskopierat',
+	'kirbydesk.workflow.backup.done.text'        => 'Det publiceras så snart webbplatsen är live.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Säkerhetskopieringen misslyckades',
+	'kirbydesk.workflow.backup.error'            => 'Säkerhetskopieringen misslyckades: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Säkerhetskopieringen misslyckades.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Inga ändringar sedan senaste säkerhetskopieringen.',
 ];

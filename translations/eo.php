@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 ŝanĝo',
 	'kirbydesk.workflow.count'           => '{count} ŝanĝoj',
 	'kirbydesk.workflow.history.more'    => 'Vidi la tutan historion en GitHub',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Savkopii',
+	'kirbydesk.workflow.backup.publish.content'  => 'Savkopii enhavon',
+	'kirbydesk.workflow.backup.running'          => 'Savkopiante enhavon…',
+	'kirbydesk.workflow.backup.confirm'          => 'Savkopii enhavon',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Ĉiu konservita enhavo estos savkopiita. La retejo ankoraŭ ne estas publika.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Nekonservitaj ŝanĝoj ne estos savkopiitaj.',
+	'kirbydesk.workflow.backup.running.text'     => 'La enhavo estas savkopiata. Tio povas daŭri momenton.',
+	'kirbydesk.workflow.backup.done'             => 'Enhavo savkopiita',
+	'kirbydesk.workflow.backup.done.text'        => 'Ĝi publikiĝos tuj kiam la retejo estos publika.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Savkopio malsukcesis',
+	'kirbydesk.workflow.backup.error'            => 'Savkopio malsukcesis: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Savkopio malsukcesis.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Neniuj ŝanĝoj ekde la lasta savkopio.',
 ];

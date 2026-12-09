@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 muutos',
 	'kirbydesk.workflow.count'           => '{count} muutosta',
 	'kirbydesk.workflow.history.more'    => 'Näytä koko historia GitHubissa',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Varmuuskopioi',
+	'kirbydesk.workflow.backup.publish.content'  => 'Varmuuskopioi sisältö',
+	'kirbydesk.workflow.backup.running'          => 'Varmuuskopioidaan sisältöä…',
+	'kirbydesk.workflow.backup.confirm'          => 'Varmuuskopioi sisältö',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Kaikki tallennettu sisältö varmuuskopioidaan. Sivustoa ei ole vielä julkaistu.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Tallentamattomia muutoksia ei varmuuskopioida.',
+	'kirbydesk.workflow.backup.running.text'     => 'Sisältöä varmuuskopioidaan. Tämä voi kestää hetken.',
+	'kirbydesk.workflow.backup.done'             => 'Sisältö varmuuskopioitu',
+	'kirbydesk.workflow.backup.done.text'        => 'Se julkaistaan heti, kun sivusto on julkaistu.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Varmuuskopiointi epäonnistui',
+	'kirbydesk.workflow.backup.error'            => 'Varmuuskopiointi epäonnistui: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Varmuuskopiointi epäonnistui.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Ei muutoksia edellisen varmuuskopion jälkeen.',
 ];

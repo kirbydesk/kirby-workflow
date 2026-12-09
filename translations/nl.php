@@ -39,4 +39,18 @@ return [
 	'kirbydesk.workflow.count.one'       => '1 wijziging',
 	'kirbydesk.workflow.count'           => '{count} wijzigingen',
 	'kirbydesk.workflow.history.more'    => 'Volledige geschiedenis op GitHub bekijken',
+	// Without Production (setting `backupOnly`): the button only backs up the content
+	'kirbydesk.workflow.backup.publish'          => 'Back-up maken',
+	'kirbydesk.workflow.backup.publish.content'  => 'Back-up van inhoud',
+	'kirbydesk.workflow.backup.running'          => 'Back-up van inhoud wordt gemaakt…',
+	'kirbydesk.workflow.backup.confirm'          => 'Back-up van inhoud',
+	'kirbydesk.workflow.backup.confirm.text'     => 'Van alle opgeslagen inhoud wordt een back-up gemaakt. De website is nog niet live.',
+	'kirbydesk.workflow.backup.confirm.unsaved'  => 'Niet-opgeslagen wijzigingen worden niet meegenomen.',
+	'kirbydesk.workflow.backup.running.text'     => 'Er wordt een back-up van de inhoud gemaakt. Dit kan even duren.',
+	'kirbydesk.workflow.backup.done'             => 'Back-up gemaakt',
+	'kirbydesk.workflow.backup.done.text'        => 'De inhoud gaat live zodra de website live is.',
+	'kirbydesk.workflow.backup.error.headline'   => 'Back-up mislukt',
+	'kirbydesk.workflow.backup.error'            => 'Back-up mislukt: {reason}',
+	'kirbydesk.workflow.backup.error.unknown'    => 'Back-up mislukt.',
+	'kirbydesk.workflow.backup.changes.none'     => 'Geen wijzigingen sinds de laatste back-up.',
 ];

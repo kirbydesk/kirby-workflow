@@ -71,6 +71,7 @@ $extension['areas'] = [
 						'props'     => [
 							'tab'        => $tab,
 							'hasChanges' => $settings->contentRepository !== null,
+							'backup'     => $settings->backupOnly,
 						],
 					];
 				},
@@ -80,15 +81,20 @@ $extension['areas'] = [
 			// Like the activation question of kirby-explorer: small headline, the facts in a notice box. The dialog
 			// stays open while publishing runs and shows the result – it starts the run itself (API `workflow/publish`)
 			'workflow/publish' => [
-				'load' => fn () => [
-					'component' => 'k-workflow-publish-dialog',
-					'props'     => [
-						'headline'     => I18n::translate('kirbydesk.workflow.confirm'),
-						'text'         => I18n::translate('kirbydesk.workflow.confirm.text') . ' ' . I18n::translate('kirbydesk.workflow.confirm.unsaved'),
-						'size'         => 'medium',
-						'submitButton' => I18n::translate('kirbydesk.workflow.publish'),
-					],
-				],
+				'load' => function () use ($settings) {
+					// Without a live website the button only backs up the content – its own texts
+					$t = fn (string $key) => I18n::translate('kirbydesk.workflow.' . ($settings()->backupOnly ? 'backup.' : '') . $key);
+
+					return [
+						'component' => 'k-workflow-publish-dialog',
+						'props'     => [
+							'headline'     => $t('confirm'),
+							'text'         => $t('confirm.text') . ' ' . $t('confirm.unsaved'),
+							'size'         => 'medium',
+							'submitButton' => $t('publish'),
+						],
+					];
+				},
 			],
 		],
 	],

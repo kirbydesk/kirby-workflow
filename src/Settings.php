@@ -26,7 +26,9 @@ class Settings
 		/** Workflow that publishes the code (for „Last published“ under „Code“) */
 		public readonly string|null $codeWorkflow = null,
 		/** Runs of the workflow whose name starts with this bring no content live (e.g. only code) – ignored */
-		public readonly string|null $ignoreRuns = null
+		public readonly string|null $ignoreRuns = null,
+		/** The workflow only backs up the content (no live website yet) – the Panel says „Back up“ instead of „Publish“ */
+		public readonly bool $backupOnly = false
 	) {
 	}
 
@@ -67,7 +69,8 @@ class Settings
 			contentRepository: $github['contentRepository'] ?? null,
 			contentRef:        $github['contentRef'] ?? 'main',
 			codeWorkflow:      $github['codeWorkflow'] ?? null,
-			ignoreRuns:        is_string($github['ignoreRuns'] ?? null) && $github['ignoreRuns'] !== '' ? $github['ignoreRuns'] : null
+			ignoreRuns:        is_string($github['ignoreRuns'] ?? null) && $github['ignoreRuns'] !== '' ? $github['ignoreRuns'] : null,
+			backupOnly:        ($github['backupOnly'] ?? false) === true
 		);
 	}
 
